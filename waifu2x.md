@@ -16,7 +16,7 @@ Includes all known publicly available waifu2x models:
   - scale2.0x noise3_scale2.0x noise2_scale2.0x noise1_scale2.0x noise0_scale2.0x
 - upconv_7_photo
   - scale2.0x noise0_scale2.0x noise1_scale2.0x noise2_scale2.0x noise3_scale2.0x
-- cunet
+- cunet: tile size (`block_w` and `block_h`) must be multiples of 4.
   - noise0 noise1 noise2 noise3
   - scale2.0x
   - noise0_scale2.0x noise1_scale2.0x noise2_scale2.0x noise3_scale2.0x
@@ -38,5 +38,5 @@ flt = core.ov.Model(src.fmtc.resample(scale=2, kernel="bicubic", a1=0, a2=0.5), 
 
 
 # Notes
-- cunet networks work best when the tile size (`block_w`/`block_h`) is in range 60 - 150.
+- cunet networks work best when the tile size (`block_w`/`block_h`) is in range 60 - 150 and multiples of 4.
 
