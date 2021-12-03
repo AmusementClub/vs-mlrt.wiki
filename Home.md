@@ -1,8 +1,9 @@
 Welcome to the vs-mlrt wiki!
 
-The goal of the project to provide high optimized AI inference runtime for VapourSynth.
+The goal of the project to provide highly-optimized AI inference runtime for VapourSynth.
 
-# vs-ov: OpenVINO Pure CPU AI Inference Runtime
+# Runtimes
+- [vs-ov](vsov): OpenVINO Pure CPU AI Inference Runtime
 
 # Models
 
