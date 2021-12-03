@@ -1,4 +1,4 @@
-[DPIR](https://github.com/cszn/DPIR), or Plug-and-Play Image Restoration with Deep Denoiser Prior is a denoise and deblocking neural network. See also https://github.com/HolyWu/vs-dpir.
+[DPIR](https://github.com/cszn/DPIR), or Plug-and-Play Image Restoration with Deep Denoiser Prior, is a denoise and deblocking neural network. See also https://github.com/HolyWu/vs-dpir.
 
 DPIR requires a strength parameter.
 
