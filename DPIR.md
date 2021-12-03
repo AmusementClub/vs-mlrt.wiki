@@ -12,7 +12,7 @@ Includes these models:
   - drunet_deblocking_color: RGB deblocking
 
 # Requirements & Parameters
-1. `block_w` must be multiples of 8.
+1. `block_w` and `block_h` (tile size) must be multiples of 8.
 2. All DPIR models require a strength parameter, or `sigma`, and you need to pass that in the form of a GRAYS clip (with normalization factor 255), see examples below for details.
 
 # Usage
