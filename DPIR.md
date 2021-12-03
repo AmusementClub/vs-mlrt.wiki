@@ -11,16 +11,16 @@ Includes these models:
   - drunet_deblocking_grayscale: GRAY deblocking
   - drunet_deblocking_color: RGB deblocking
 
-## Requirements & Parameters
+# Requirements & Parameters
 1. `block_w` must be multiples of 8.
 2. All DPIR models require a strength parameter, or `sigma`, and you need to pass that in the form of a GRAYS clip (with normalization factor 255), see examples below for details.
 
-## Usage
+# Usage
 ```python
 src = core.std.BlankClip(width=640, height=360, format=vs.GRAYS)
 sigma = 2.0
 flt = core.ov.Model([src, core.std.BlankClip(src, color=sigma/255.0)], "drunet_gray.onnx")
 ```
 
-## Notes
+# Notes
 DPIR is a huge network and it is extremely slow when running on CPU (e.g. for 360p input, you might see 0.05fps/cpu).
