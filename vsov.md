@@ -1,6 +1,6 @@
 The vs-openvino plugin provides optimized *pure* CPU runtime for some popular AI filters.
 
-## Building and Installation
+# Building and Installation
 
 To build, you will need [OpenVINO](https://docs.openvino.ai/latest/get_started.html) and its dependencies.
 Only `Model Optimizer` and `Inference Engine` are required.
@@ -24,7 +24,7 @@ cmake --install build --prefix install
 You should find `vsov.dll` (or libvsov.so) under `install/bin`. You will also need Intel TBB (you can get
 `tbb.dll` from OpenVINO release).
 
-## Usage
+# Usage
 
 Prototype: `core.ov.Model(clip[] clips, string network_path[, int pad = 0, int block_w = 0, int block_h = 0, string device = "CPU"])`
 
