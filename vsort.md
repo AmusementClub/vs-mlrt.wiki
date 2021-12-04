@@ -39,3 +39,16 @@ When `pad = 0` (which is the default), the filter will internally try to resize 
 The general rule is to either:
 1. left out `pad`, `block_w`, `block_h` at all and just process the input frame in one tile, or
 2. set all three so that the frame is processed in `block_w` x `block_h` tiles, and adjacent tiles will have an overlap of `pad` pixels on both directions. The overlapped region will be throw out so that only internal output pixels are used.
+
+# Examples
+The CPU Backend:
+```python
+src = core.std.BlankClip(width=1920, height=1080, format=vs.RGBS)
+flt = core.ort.Model(src, "upconv_7_anime_style_art_rgb_scale2.0x.onnx")
+```
+
+CUDA GPU Backend:
+```python
+src = core.std.BlankClip(width=1920, height=1080, format=vs.RGBS)
+flt = core.ort.Model(src, "upconv_7_anime_style_art_rgb_scale2.0x.onnx", provider="CUDA")
+```
