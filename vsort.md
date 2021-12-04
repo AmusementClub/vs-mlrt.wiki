@@ -7,7 +7,7 @@ To build, you will need [ONNX Runtime](https://www.onnxruntime.ai/), [protobuf](
 Please refer to [ONNX Runtime Docs](https://onnxruntime.ai/docs/install/) for installation notes.
 Or, you can use our prebuilt Windows binary releases from [AmusementClub](https://github.com/AmusementClub/onnxruntime/releases/latest/).
 
-Please refer to our [github actions workflow](../.github/workflows/windows-ort.yml) for sample building instructions.
+Please refer to our [github actions workflow](https://github.com/AmusementClub/vs-mlrt/blob/master/.github/workflows/windows-ort.yml) for sample building instructions.
 
 If you only use the CPU backend, then you just need to extract binary release into your `vapoursynth/plugins` directory.
 
