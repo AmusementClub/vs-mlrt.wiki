@@ -2,7 +2,7 @@
 
 Link:
  - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211203/waifu2x_v2.7z
- - (preview) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/waifu2x_v3.7z; only required for vstrt.
+ - (preview) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/waifu2x_v3.7z; only required for [vstrt](vstrt).
 
 # Models
 Includes all known publicly available waifu2x models:
