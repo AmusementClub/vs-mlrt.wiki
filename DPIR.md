@@ -2,7 +2,10 @@
 
 DPIR requires a strength parameter.
 
-Link: https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/dpir_v3.7z
+Link:
+ - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211203/dpir_v2.7z
+ - (preview) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/dpir_v3.7z (only required for [vstrt](vstrt))
+
 Includes these models:
 - Denoise models, default sigma is 5.0
   - drunet_gray: GRAY denoise
