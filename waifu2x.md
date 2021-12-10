@@ -1,6 +1,6 @@
 [Waifu2x](https://github.com/nagadomi/waifu2x) is a well-known image super-resolution neural network for anime-style arts.
 
-Link: https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/waifu2x_v2.7z
+Link: https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/waifu2x_v3.7z
 
 # Models
 Includes all known publicly available waifu2x models:
