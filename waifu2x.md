@@ -26,7 +26,24 @@ Includes all known publicly available waifu2x models:
   - scale2.0x
   - noise0_scale2.0x noise1_scale2.0x noise2_scale2.0x noise3_scale2.0x
 
-# Usage
+# `vsmlrt.py` wrapper Usage
+In order to simplify usage, we provided a Python wrapper module [vsmlrt](https://github.com/AmusementClub/vs-mlrt/blob/master/scripts/vsmlrt.py) that provides full functionality of waifu2x caffe but with a more Pythonic interface:
+```python
+from vsmlrt import Waifu2x, Waifu2xModel
+
+src = core.std.BlankClip(format=vs.RGBS)
+
+# backend could be: "ort-cpu", "ort-cuda", "ov-cpu"; suggested choice is "ov-cpu" for pure CPU and "ort-cuda" for GPU.
+# if using ORT CUDA/GPU backend:
+#   - use device_id to select device
+#   - set cudnn_benchmark=False to reduce script reload latency when debugging, but with slight throughput performance penalty.
+flt = Waifu2x(src, noise=-1, scale=2, model=Waifu2xModel.upconv_7_anime_style_art_rgb, backend="ort-cuda", cudnn_benchmark=True)
+```
+
+# Raw Model Usage
+
+This section is mostly for reference purposes as the suggested way is to use the [vsmlrt.py](https://github.com/AmusementClub/vs-mlrt/blob/master/scripts/vsmlrt.py).
+
 ```python
 src = core.std.BlankClip(width=1920, height=1080, format=vs.RGBS)
 flt = core.ov.Model(src, "upconv_7_anime_style_art_rgb_scale2.0x.onnx")
