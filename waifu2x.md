@@ -34,7 +34,7 @@ from vsmlrt import Waifu2x, Waifu2xModel, Backend
 src = core.std.BlankClip(format=vs.RGBS)
 
 # backend could be:
-#  - CPU Backend.OV_CPU(): recommended, generally faster on CPU.
+#  - CPU Backend.OV_CPU(): the recommended CPU backend; generally faster than ORT-CPU.
 #  - CPU Backend.ORT_CPU(num_streams=1, verbosity=2): vs-ort cpu backend.
 #  - GPU Backend.ORT_CUDA(device_id=0, cudnn_benchmark=True, num_streams=1, verbosity=2)
 #     - use device_id to select device
