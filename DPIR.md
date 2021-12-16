@@ -32,8 +32,8 @@ src = core.std.BlankClip(format=vs.RGBS) # or vs.GRAYS for gray only models
 #     - use device_id to select device
 #     - set cudnn_benchmark=False to reduce script reload latency when debugging, but with slight throughput performance penalty.
 # DPIR is a huge model and GPU backend is highly recommended.
-# If the model runs out of GPU memory, increase tilesize.
-flt = DPIR(src, strength=5, model=DPIRModel.drunet_color, tilesize=2, backend=Backend.ORT_CUDA())
+# If the model runs out of GPU memory, increase the tiles parameter.
+flt = DPIR(src, strength=5, model=DPIRModel.drunet_color, tiles=2, backend=Backend.ORT_CUDA())
 ```
 
 If you want to use variable strength, you can also pass a GRAYS clip as `strength` parameter that has the same dimension as the input clip where each pixel stores the DPIR strength for that pixel.
