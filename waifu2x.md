@@ -29,15 +29,17 @@ Includes all known publicly available waifu2x models:
 # `vsmlrt.py` wrapper Usage
 In order to simplify usage, we provided a Python wrapper module [vsmlrt](https://github.com/AmusementClub/vs-mlrt/blob/master/scripts/vsmlrt.py) that provides full functionality of waifu2x caffe but with a more Pythonic interface:
 ```python
-from vsmlrt import Waifu2x, Waifu2xModel
+from vsmlrt import Waifu2x, Waifu2xModel, Backend
 
 src = core.std.BlankClip(format=vs.RGBS)
 
-# backend could be: "ort-cpu", "ort-cuda", "ov-cpu"; suggested choice is "ov-cpu" for pure CPU and "ort-cuda" for GPU.
-# if using ORT CUDA/GPU backend:
-#   - use device_id to select device
-#   - set cudnn_benchmark=False to reduce script reload latency when debugging, but with slight throughput performance penalty.
-flt = Waifu2x(src, noise=-1, scale=2, model=Waifu2xModel.upconv_7_anime_style_art_rgb, backend="ort-cuda", cudnn_benchmark=True)
+# backend could be:
+#  - CPU Backend.OV_CPU(): recommended, generally faster on CPU.
+#  - CPU Backend.ORT_CPU(num_streams=1, verbosity=2): vs-ort cpu backend.
+#  - GPU Backend.ORT_CUDA(device_id=0, cudnn_benchmark=True, num_streams=1, verbosity=2)
+#     - use device_id to select device
+#     - set cudnn_benchmark=False to reduce script reload latency when debugging, but with slight throughput performance penalty.
+flt = Waifu2x(src, noise=-1, scale=2, model=Waifu2xModel.upconv_7_anime_style_art_rgb, backend=Backend.ORT_CUDA())
 ```
 
 # Raw Model Usage
