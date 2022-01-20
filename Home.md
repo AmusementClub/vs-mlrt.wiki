@@ -34,6 +34,7 @@ The following models are available:
 | drunet_gray  | 1920x1080  | 2.62       | 4011           | trt[9]                  |
 | drunet_gray  | 1920x1080  | 5.93       | 2911           | trt[9], fp16            |
 | drunet_gray  | 1920x1080  | 6.11       | 2915           | trt[9], fp16, use graph |
+| drunet_gray  | 1920x1080  | 6.67       | 3437           | trt[*], fp16            |
 | drunet_gray  | 1920x1080  | 2.20       | 11837          | pytorch[10]             |
 | drunet_gray  | 1920x1080  | 3.72       | 11583          | pytorch[10], fp16       |
 | drunet_gray  | 1920x1080  | 2.67       | 4189           | pytorch[10], trt        |
@@ -132,3 +133,5 @@ The following models are available:
 8. VapourSynth R57, Icelake Server 32C64T @2.90 GHz, Windows Server 2019, vs-dpir v1.7.1, PyTorch 1.10.1, NumPy [`1.21.5+mkl`](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 9. VapourSynth R57, Tesla A10, Windows Server 2019, Graphics Driver 511.23, vs-mlrt v5
 10. VapourSynth R57, Tesla A10, Windows Server 2019, Graphics Driver 511.23, vs-dpir v1.7.1, vs-realesrgan v2.0.0, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
+
+*: VapourSynth R57, Tesla A10, Windows Server 2019, Graphics Driver 511.23, vs-mlrt v5 (`TRT.static_shape=True`)
