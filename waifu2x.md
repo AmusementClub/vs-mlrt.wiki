@@ -140,6 +140,15 @@ Input size: 1920x1080
 
 
 ## EPYC Milan 16C32T @2.55 GHz
+Software: VapourSynth R57, Windows Server 2019
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. VapourSynth-Waifu2x-w2xc r8
+
+### Performance
 
 #### FP32
 | Model      | [1] ov-cpu   | [2] w2xc     |
