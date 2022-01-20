@@ -1,8 +1,7 @@
 [Waifu2x](https://github.com/nagadomi/waifu2x) is a well-known image super-resolution neural network for anime-style arts.
 
 Link:
- - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211203/waifu2x_v2.7z
- - (preview) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/waifu2x_v3.7z; only required for [vstrt](vstrt).
+ - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/waifu2x_v3.7z
 
 # Models
 Includes all known publicly available waifu2x models:
@@ -61,3 +60,29 @@ flt = core.ov.Model(src.fmtc.resample(scale=2, kernel="bicubic", a1=0, a2=0.5), 
 # Notes
 - cunet networks work best when the tile size (`block_w`/`block_h`) is in range 60 - 150 and multiples of 4.
 
+
+# Benchmarking
+
+## Tesla V100
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. VapourSynth-Waifu2x-caffe r14
+
+### Performance
+
+#### FP32
+| Model      | [1] ort-cuda fp32 | [1] trt fp32 | [1] trt fp32 (2 streams) | [2] caffe fp32 (540p patch)   |
+|:----------:|:-----------------:|:------------:|:------------------------:|:-----------------------------:|
+| upconv7    | 5.98 / 5065       | 6.60 / 5033  | 8.43 / 9253              | 1.63 / 3248                   |
+| upresnet10 | 4.36 / 5061       | N/A          | N/A                      | 1.54 / 7232                   |
+| cunet      | 2.58 / 9155       | N/A          | N/A                      | 1.11 / 11657                  |
+
+#### FP16
+| Model      | [1] ort-cuda fp16 | [1] trt fp16 | [1] trt fp16 (2 streams) |
+|:----------:|:-----------------:|:------------:|:------------------------:|
+| upconv7    | 10.4 / 5189       | 13.8 / 3041  | 26.2 / 5253              |
+| upresnet10 | 6.43 / 5059       | N/A          | N/A                      |
+| cunet      | 4.10 / 9535       | N/A          | N/A                      |
