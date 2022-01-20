@@ -31,10 +31,8 @@ The following models are available:
 | drunet_gray  | 1920x1080  | 6.90       | 13565          | pytorch[2], trt, fp16   |
 | drunet_gray  | 1920x1080  | 2.34       | 5791           | ort-cuda[9]             |
 | drunet_gray  | 1920x1080  | 3.73       | 3621           | ort-cuda[9], fp16       |
-| drunet_gray  | 1920x1080  | 2.62       | 4011           | trt[9]                  |
-| drunet_gray  | 1920x1080  | 5.93       | 2911           | trt[9], fp16            |
-| drunet_gray  | 1920x1080  | 6.11       | 2915           | trt[9], fp16, use graph |
-| drunet_gray  | 1920x1080  | 6.67       | 3437           | trt[*], fp16            |
+| drunet_gray  | 1920x1080  | 2.75       | 4015           | trt[9]                  |
+| drunet_gray  | 1920x1080  | 6.67       | 3437           | trt[9], fp16            |
 | drunet_gray  | 1920x1080  | 2.20       | 11837          | pytorch[10]             |
 | drunet_gray  | 1920x1080  | 3.72       | 11583          | pytorch[10], fp16       |
 | drunet_gray  | 1920x1080  | 2.67       | 4189           | pytorch[10], trt        |
@@ -51,8 +49,8 @@ The following models are available:
 | drunet_color | 1920x1080  | 5.60       | 13575          | pytorch[2], trt, fp16   |
 | drunet_color | 1920x1080  | 2.29       | 5823           | ort-cuda[9]             |
 | drunet_color | 1920x1080  | 3.65       | 3661           | ort-cuda[9], fp16       |
-| drunet_color | 1920x1080  | 2.58       | 4043           | trt[9]                  |
-| drunet_color | 1920x1080  | 5.57       | 2941           | trt[9], fp16            |
+| drunet_color | 1920x1080  | 2.73       | 4075           | trt[9]                  |
+| drunet_color | 1920x1080  | 6.26       | 3423           | trt[9], fp16            |
 | drunet_color | 1920x1080  | 2.12       | 11853          | pytorch[10]             |
 | drunet_color | 1920x1080  | 3.45       | 11597          | pytorch[10], fp16       |
 | drunet_color | 1920x1080  | 2.54       | 4209           | pytorch[10], trt        |
@@ -75,10 +73,10 @@ The following models are available:
 | upconv7      | 1920x1080  | 0.37       | 8612                 | ov-cpu[5]               |
 | upconv7      | 1920x1080  | 6.94       | 9765                 | ort-cuda[9]             |
 | upconv7      | 1920x1080  | 9.66       | 6049                 | ort-cuda[9], fp16       |
-| upconv7      | 1920x1080  | 7.71       | 5513                 | trt[9]                  |
-| upconv7      | 1920x1080  | 15.8       | 3855                 | trt[9], fp16            |
-| upconv7      | 1920x1080  | 8.55       | 9759                 | trt[9], 2 streams       |
-| upconv7      | 1920x1080  | 19.5       | 6093                 | trt[9], fp16, 2 streams |
+| upconv7      | 1920x1080  | 7.83       | 5511                 | trt[9]                  |
+| upconv7      | 1920x1080  | 16.1       | 3501                 | trt[9], fp16            |
+| upconv7      | 1920x1080  | 8.61       | 9731                 | trt[9], 2 streams       |
+| upconv7      | 1920x1080  | 19.9       | 5701                 | trt[9], fp16, 2 streams |
 | upresnet10   | 1920x1080  | 4.36       | 5061                 | ort-cuda[1]             |
 | upresnet10   | 1920x1080  | 6.43       | 5059                 | ort-cuda[1], fp16       |
 | upresnet10   | 1920x1080  | 4.27       | 1879                 | ort-cuda[1], 540p patch |
@@ -116,10 +114,8 @@ The following models are available:
 | animevideo-xsx2 | 1920x1080  | 0.42       | 5201                 | ov-cpu[5]               |
 | animevideo-xsx2 | 1920x1080  | 0.064      | 2883                 | pytorch[8]              |
 | animevideo-xsx2 | 1920x1080  | 4.15       | 2817                 | ort-cuda[9]             |
-| animevideo-xsx2 | 1920x1080  | 4.78       | 1941                 | trt[9]                  |
-| animevideo-xsx2 | 1920x1080  | 10.3       | 1475                 | trt[9], fp16            |
-| animevideo-xsx2 | 1920x1080  | 5.02       | 3093                 | trt[9], 2 streams       |
-| animevideo-xsx2 | 1920x1080  | 10.8       | 2163                 | trt[9], fp16, 2 streams |
+| animevideo-xsx2 | 1920x1080  | 4.97       | 1965                 | trt[9]                  |
+| animevideo-xsx2 | 1920x1080  | 11.5       | 1881                 | trt[9], fp16            |
 | animevideo-xsx2 | 1920x1080  | 3.47       | 7075                 | pytorch[2]              |
 | animevideo-xsx2 | 1920x1080  | 4.90       | 4585                 | pytorch[2], fp16        |
 
@@ -131,7 +127,5 @@ The following models are available:
 6. VapourSynth R57, Icelake Server 32C64T @2.90 GHz, Windows Server 2019, VapourSynth-Waifu2x-w2xc r8
 7. VapourSynth R57, EPYC Milan 16C32T @2.55 GHz, Windows Server 2019, VapourSynth-Waifu2x-w2xc r8
 8. VapourSynth R57, Icelake Server 32C64T @2.90 GHz, Windows Server 2019, vs-dpir v1.7.1, PyTorch 1.10.1, NumPy [`1.21.5+mkl`](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
-9. VapourSynth R57, Tesla A10, Windows Server 2019, Graphics Driver 511.23, vs-mlrt v5
+9. VapourSynth R57, Tesla A10, Windows Server 2019, Graphics Driver 511.23, vs-mlrt v6
 10. VapourSynth R57, Tesla A10, Windows Server 2019, Graphics Driver 511.23, vs-dpir v1.7.1, vs-realesrgan v2.0.0, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
-
-*: VapourSynth R57, Tesla A10, Windows Server 2019, Graphics Driver 511.23, vs-mlrt [`343be9e`](https://github.com/AmusementClub/vs-mlrt/commit/343be9e637f03f0e27caf748acd7639356a8c361) (`TRT.static_shape=True`)
