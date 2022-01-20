@@ -45,16 +45,16 @@ The following models are available:
 
 | Model        | Input Size | Speed(fps) | Device RAM Usage(MB) | Backend                 |
 |--------------|------------|------------|----------------------|-------------------------|
-| upconv7_rgb  | 1920x1080  | 5.98       | 5065                 | ort-cuda[1]             |
-| upconv7_rgb  | 1920x1080  | 10.4       | 5189                 | ort-cuda[1], fp16       |
-| upconv7_rgb  | 1920x1080  | 6.54       | 5031                 | trt[1]                  |
-| upconv7_rgb  | 1920x1080  | 13.7       | 3041                 | trt[1], fp16            |
-| upconv7_rgb  | 1920x1080  | 8.47       | 9283                 | trt[1], 2 streams       |
-| upconv7_rgb  | 1920x1080  | 25.7       | 5303                 | trt[1], fp16, 2 streams |
-| upconv7_rgb  | 1920x1080  | 5.66       | 3355                 | ort-cuda[1], 540p patch |
-| upconv7_rgb  | 1920x1080  | 1.63       | 3248                 | caffe[3], 540p patch    |
-| upconv7_rgb  | 1920x1080  | 1.14       | 15547                | ov-cpu[4]               |
-| upconv7_rgb  | 1920x1080  | 0.37       | 8612                 | ov-cpu[5]               |
+| upconv7      | 1920x1080  | 5.98       | 5065                 | ort-cuda[1]             |
+| upconv7      | 1920x1080  | 10.4       | 5189                 | ort-cuda[1], fp16       |
+| upconv7      | 1920x1080  | 6.54       | 5031                 | trt[1]                  |
+| upconv7      | 1920x1080  | 13.7       | 3041                 | trt[1], fp16            |
+| upconv7      | 1920x1080  | 8.47       | 9283                 | trt[1], 2 streams       |
+| upconv7      | 1920x1080  | 25.7       | 5303                 | trt[1], fp16, 2 streams |
+| upconv7      | 1920x1080  | 5.66       | 3355                 | ort-cuda[1], 540p patch |
+| upconv7      | 1920x1080  | 1.63       | 3248                 | caffe[3], 540p patch    |
+| upconv7      | 1920x1080  | 1.14       | 15547                | ov-cpu[4]               |
+| upconv7      | 1920x1080  | 0.37       | 8612                 | ov-cpu[5]               |
 | upresnet10   | 1920x1080  | 4.36       | 5061                 | ort-cuda[1]             |
 | upresnet10   | 1920x1080  | 6.43       | 5059                 | ort-cuda[1], fp16       |
 | upresnet10   | 1920x1080  | 4.27       | 1879                 | ort-cuda[1], 540p patch |
