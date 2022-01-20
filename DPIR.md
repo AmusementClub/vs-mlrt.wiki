@@ -47,3 +47,57 @@ flt = core.ov.Model([src, core.std.BlankClip(src, color=sigma/255.0)], "drunet_g
 
 # Notes
 DPIR is a huge network and it is extremely slow when running on CPU (e.g. for 360p input, you might see 0.05fps/cpu).
+
+
+# Benchmarking
+Measurements: FPS / Device Memory (GB)
+
+Device memory:
+- GPU: device memory including context
+
+## Tesla V100
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. vs-dpir v1.7.1, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
+
+### Performance
+
+#### FP32
+| Model | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [2] cuda     | [2] trt      |
+|:-----:|:-------------|:-----------:|:-------------------:|:------------:|:------------:|
+| gray  | 2.45 / 5188  | 2.59 / 3979 |                     | 2.27 / 11552 | 2.45 / 3959  |
+| color | 2.39 / 5220  | 2.51 / 4011 | 2.56 / 7187         | 2.12 / 11558 | 2.26 / 3979  |
+
+#### FP16
+| Model | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [2] cuda     | [2] trt      |
+|:-----:|:-------------|:-----------:|:-------------------:|:------------:|:------------:|
+| gray  | 5.20 / 3018  | 8.09 / 2831 |                     | 4.55 / 11289 | 6.93 / 3461  |
+| color | 4.95 / 3058  | 7.54 / 2863 | 7.70 / 4135         | 4.29 / 11302 | 5.60 / 3473  |
+
+
+## Tesla A10
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. vs-dpir v1.7.1, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
+
+### Performance
+
+#### FP32
+| Model | [1] ort-cuda | [1] trt     | [2] cuda     | [2] trt      |
+|:-----:|:-------------|:-----------:|:------------:|:------------:|
+| gray  | 2.34 / 5791  | 2.75 / 4015 | 2.20 / 11837 | 2.67 / 4189  |
+| color | 2.29 / 5823  | 2.73 / 4075 | 2.12 / 11853 | 2.54 / 4209  |
+
+#### FP16
+| Model | [1] ort-cuda | [1] trt     | [2] cuda     | [2] trt      |
+|:-----:|:-------------|:-----------:|:------------:|:------------:|
+| gray  | 3.73 / 3621  | 6.67 / 3437 | 3.72 / 11853 | 6.17 / 4079  |
+| color | 3.65 / 3661  | 6.26 / 3423 | 3.45 / 11597 | 5.25 / 4103  |
