@@ -33,6 +33,7 @@ The following models are available:
 | drunet_gray  | 1920x1080  | 3.73       | 3621           | ort-cuda[9], fp16       |
 | drunet_gray  | 1920x1080  | 2.62       | 4011           | trt[9]                  |
 | drunet_gray  | 1920x1080  | 5.93       | 2911           | trt[9], fp16            |
+| drunet_gray  | 1920x1080  | 6.11       | 2915           | trt[9], fp16, use graph |
 | drunet_gray  | 1920x1080  | 2.20       | 11837          | pytorch[10]             |
 | drunet_gray  | 1920x1080  | 3.72       | 11583          | pytorch[10], fp16       |
 | drunet_gray  | 1920x1080  | 2.67       | 4189           | pytorch[10], trt        |
