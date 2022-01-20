@@ -62,9 +62,15 @@ flt = core.ov.Model(src.fmtc.resample(scale=2, kernel="bicubic", a1=0, a2=0.5), 
 
 
 # Benchmarking
+Measurements: FPS / Device Memory (GB)
+
+Device memory:
+- CPU: private memory including VapourSynth
+- GPU: device memory including context
 
 ## Tesla V100
 Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+
 Input size: 1920x1080
 
 ### Backends
@@ -86,3 +92,59 @@ Input size: 1920x1080
 | upconv7    | 10.4 / 5189       | 13.8 / 3041  | 26.2 / 5253              |
 | upresnet10 | 6.43 / 5059       | N/A          | N/A                      |
 | cunet      | 4.10 / 9535       | N/A          | N/A                      |
+
+
+## Tesla A10
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+
+### Performance
+
+#### FP32
+| Model      | [1] ort-cuda fp32 | [1] trt fp32 | [1] trt fp32 (2 streams) |
+|:----------:|:-----------------:|:------------:|:------------------------:|
+| upconv7    | 6.94 / 9765       | 7.83 / 5511  | 8.61 / 9731              |
+| upresnet10 | 3.90 / 5665       | N/A          | N/A                      |
+| cunet      | 2.20 / 18469      | N/A          | N/A                      |
+
+#### FP16
+| Model      | [1] ort-cuda fp16 | [1] trt fp16 | [1] trt fp16 (2 streams) |
+|:----------:|:-----------------:|:------------:|:------------------------:|
+| upconv7    | 9.66 / 6049       | 16.1 / 3501  | 19.9 / 5701              |
+| upresnet10 | 6.53 / 5663       | N/A          | N/A                      |
+| cunet      | 3.26 / 10017      | N/A          | N/A                      |
+
+
+## Icelake Server 32C64T @2.90 GHz
+Software: VapourSynth R57, Windows Server 2019
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. VapourSynth-Waifu2x-w2xc r8
+
+### Performance
+
+#### FP32
+| Model      | [1] ov-cpu   | [2] w2xc     |
+|:----------:|:------------:|:------------:|
+| upconv7    | 1.14 / 15547 | N/A          |
+| upresnet10 | 1.27 / 7245  | N/A          |
+| cunet      | 0.57 / 10943 | N/A          |
+| anime rgb  | 0.62 / 15578 | 0.048 / 1145 |
+
+
+## EPYC Milan 16C32T @2.55 GHz
+
+#### FP32
+| Model      | [1] ov-cpu   | [2] w2xc     |
+|:----------:|:------------:|:------------:|
+| upconv7    | 0.37 / 8612  | N/A          |
+| upresnet10 | 0.44 / 7143  | N/A          |
+| cunet      | 0.23 / 10943 | N/A          |
+| anime rgb  | 0.21 / 15439 | 0.039 / 1183 |
