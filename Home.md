@@ -40,5 +40,59 @@ The following models are available:
 | drunet_color | 1920x1080  | 2.26       | 14879          | pytorch[2], trt         |
 | drunet_color | 1920x1080  | 5.60       | 13575          | pytorch[2], trt, fp16   |
 
+
+## Waifu2x
+
+| Model        | Input Size | Speed(fps) | Device RAM Usage(MB) | Backend                 |
+|--------------|------------|------------|----------------------|-------------------------|
+| upconv7_rgb  | 1920x1080  | 5.98       | 5065                 | ort-cuda[1]             |
+| upconv7_rgb  | 1920x1080  | 10.4       | 5189                 | ort-cuda[1], fp16       |
+| upconv7_rgb  | 1920x1080  | 6.54       | 5031                 | trt[1]                  |
+| upconv7_rgb  | 1920x1080  | 13.7       | 3041                 | trt[1], fp16            |
+| upconv7_rgb  | 1920x1080  | 8.47       | 9283                 | trt[1], 2 streams       |
+| upconv7_rgb  | 1920x1080  | 25.7       | 5303                 | trt[1], fp16, 2 streams |
+| upconv7_rgb  | 1920x1080  | 5.66       | 3355                 | ort-cuda[1], 540p patch |
+| upconv7_rgb  | 1920x1080  | 1.63       | 3248                 | caffe[3], 540p patch    |
+| upconv7_rgb  | 1920x1080  | 1.14       | 15547                | ov-cpu[4]               |
+| upconv7_rgb  | 1920x1080  | 0.37       | 8612                 | ov-cpu[5]               |
+| upresnet10   | 1920x1080  | 4.36       | 5061                 | ort-cuda[1]             |
+| upresnet10   | 1920x1080  | 6.43       | 5059                 | ort-cuda[1], fp16       |
+| upresnet10   | 1920x1080  | 4.27       | 1879                 | ort-cuda[1], 540p patch |
+| upresnet10   | 1920x1080  | 1.54       | 7232                 | caffe[3], 540p patch    |
+| upresnet10   | 1920x1080  | 1.27       | 7245                 | ov-cpu[4]               |
+| upresnet10   | 1920x1080  | 0.44       | 7143                 | ov-cpu[5]               |
+| cunet        | 1920x1080  | 2.58       | 9155                 | ort-cuda[1]             |
+| cunet        | 1920x1080  | 4.10       | 9535                 | ort-cuda[1], fp16       |
+| cunet        | 1920x1080  | 2.48       | 4955                 | ort-cuda[1], 540p patch |
+| cunet        | 1920x1080  | 1.11       | 11657                | caffe[3], 540p patch    |
+| cunet        | 1920x1080  | 0.57       | 10943                | ov-cpu[4]               |
+| cunet        | 1920x1080  | 0.23       | 10943                | ov-cpu[5]               |
+| anime rgb    | 1920x1080  | 0.62       | 15578                | ov-cpu[4]               |
+| anime rgb    | 1920x1080  | 0.21       | 15439                | ov-cpu[5]               |
+| anime rgb    | 1920x1080  | 0.048      | 1145                 | w2xc[6]                 |
+| anime rgb    | 1920x1080  | 0.039      | 1183                 | w2xc[7]                 |
+
+
+## RealESRGANv2
+
+| Model           | Input Size | Speed(fps) | Device RAM Usage(MB) | Backend                 |
+|-----------------|------------|------------|----------------------|-------------------------|
+| animevideo-xsx2 | 1920x1080  | 5.27       | 2213                 | ort-cuda[1]             |
+| animevideo-xsx2 | 1920x1080  | 5.98       | 1811                 | trt[1]                  |
+| animevideo-xsx2 | 1920x1080  | 11.0       | 1291                 | trt[1], fp16            |
+| animevideo-xsx2 | 1920x1080  | 6.70       | 2971                 | trt[1], 2 streams       |
+| animevideo-xsx2 | 1920x1080  | 17.2       | 1933                 | trt[1], fp16, 2 streams |
+| animevideo-xsx2 | 1920x1080  | 3.64       | 6799                 | pytorch[2]              |
+| animevideo-xsx2 | 1920x1080  | 4.72       | 4291                 | pytorch[2], fp16        |
+| animevideo-xsx2 | 1920x1080  | 1.48       | 5239                 | ov-cpu[4]               |
+| animevideo-xsx2 | 1920x1080  | 0.42       | 5201                 | ov-cpu[5]               |
+| animevideo-xsx2 | 1920x1080  | 0.064      | 2883                 | pytorch[8]              |
+
 1. VapourSynth R57, Tesla V100, Windows Server 2019, Graphics Driver 511.23, vs-mlrt v5
 2. VapourSynth R57, Tesla V100, Windows Server 2019, Graphics Driver 511.23, vs-dpir v1.7.1, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
+3. VapourSynth R57, Tesla V100, Windows Server 2019, Graphics Driver 511.23, VapourSynth-Waifu2x-caffe r14
+4. VapourSynth R57, Icelake Server 32C64T @2.90 GHz, Windows Server 2019, vs-mlrt v5
+5. VapourSynth R57, EPYC Milan 16C32T @2.55 GHz, Windows Server 2019, vs-mlrt v5
+6. VapourSynth R57, Icelake Server 32C64T @2.90 GHz, Windows Server 2019, VapourSynth-Waifu2x-w2xc r8
+7. VapourSynth R57, EPYC Milan 16C32T @2.55 GHz, Windows Server 2019, VapourSynth-Waifu2x-w2xc r8
+8. VapourSynth R57, Icelake Server 32C64T @2.90 GHz, Windows Server 2019, vs-dpir v1.7.1, PyTorch 1.10.1, NumPy [`1.21.5+mkl`](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
