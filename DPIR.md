@@ -30,7 +30,8 @@ src = core.std.BlankClip(format=vs.RGBS) # or vs.GRAYS for gray only models
 #  - GPU Backend.ORT_CUDA(device_id=0, cudnn_benchmark=True, num_streams=1, verbosity=2)
 #     - use device_id to select device
 #     - set cudnn_benchmark=False to reduce script reload latency when debugging, but with slight throughput performance penalty.
-# DPIR is a huge model and GPU backend is highly recommended.
+#  - GPU Backend.TRT(fp16=True, device_id=0, num_streams=1): TensorRT runtime, the fastest NV GPU runtime.
+# DPIR is a huge model and GPU backend is highly recommended (use TRT to provide the best performance)
 # If the model runs out of GPU memory, increase the tiles parameter.
 flt = DPIR(src, strength=5, model=DPIRModel.drunet_color, tiles=2, backend=Backend.ORT_CUDA())
 ```
