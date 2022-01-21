@@ -85,7 +85,7 @@ Input size: 1920x1080
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
 
-Software: VapourSynth R57, Windows Server 2019
+Software: VapourSynth R57, Windows Server 2019, `num_streams=16`
 
 Input size: 1920x1080
 
