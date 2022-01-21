@@ -125,7 +125,7 @@ Input size: 1920x1080
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
 
-Software: VapourSynth R57, Windows Server 2019, `num_streams=16`
+Software: VapourSynth R57, Windows Server 2019
 
 Input size: 1920x1080
 
@@ -138,16 +138,16 @@ Input size: 1920x1080
 #### FP32
 | Model      | [1] ov-cpu   | [2] w2xc     |
 |:----------:|:------------:|:------------:|
-| upconv7    | 1.14 / 15547 | N/A          |
-| upresnet10 | 1.27 / 7245  | N/A          |
-| cunet      | 0.57 / 10943 | N/A          |
-| anime rgb  | 0.62 / 15578 | 0.048 / 1145 |
+| upconv7    | 1.22 / 18750 | N/A          |
+| upresnet10 | 1.40 / 18278 | N/A          |
+| cunet      | 0.65 / 22447 | N/A          |
+| anime rgb  | 0.69 / 34619 | 0.26 / 7895  |
 
 
 ## EPYC Milan
 Hardware: EPYC Milan 32C64T @2.55 GHz
 
-Software: VapourSynth R57, Windows Server 2019, `num_streams=16`
+Software: VapourSynth R57, Windows Server 2019
 
 Input size: 1920x1080
 
@@ -160,7 +160,7 @@ Input size: 1920x1080
 #### FP32
 | Model      | [1] ov-cpu   | [2] w2xc     |
 |:----------:|:------------:|:------------:|
-| upconv7    | 0.36 / 8612  | N/A          |
-| upresnet10 | 0.36 / 7143  | N/A          |
-| cunet      | 0.20 / 10943 | N/A          |
-| anime rgb  | 0.20 / 13857 | 0.039 / 1183 |
+| upconv7    | 0.36 / 19583 | N/A          |
+| upresnet10 | 0.35 / 18694 | N/A          |
+| cunet      | 0.20 / 21644 | N/A          |
+| anime rgb  | 0.20 / 34619 | 0.28 / 5398  |
