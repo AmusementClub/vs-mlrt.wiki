@@ -12,3 +12,4 @@ The goal of the project to provide highly-optimized AI inference runtime for Vap
 The following models are available:
 - [waifu2x](waifu2x)
 - [DPIR](DPIR)
+- [RealESRGANv2](RealESRGANv2)
