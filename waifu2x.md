@@ -145,7 +145,7 @@ Input size: 1920x1080
 
 
 ## EPYC Milan
-Hardware: EPYC Milan 16C32T @2.55 GHz
+Hardware: EPYC Milan 32C64T @2.55 GHz
 
 Software: VapourSynth R57, Windows Server 2019, `num_streams=16`
 
@@ -160,7 +160,7 @@ Input size: 1920x1080
 #### FP32
 | Model      | [1] ov-cpu   | [2] w2xc     |
 |:----------:|:------------:|:------------:|
-| upconv7    | 0.37 / 8612  | N/A          |
-| upresnet10 | 0.44 / 7143  | N/A          |
-| cunet      | 0.23 / 10943 | N/A          |
-| anime rgb  | 0.21 / 15439 | 0.039 / 1183 |
+| upconv7    | 0.36 / 8612  | N/A          |
+| upresnet10 | 0.36 / 7143  | N/A          |
+| cunet      | 0.20 / 10943 | N/A          |
+| anime rgb  | 0.20 / 13857 | 0.039 / 1183 |
