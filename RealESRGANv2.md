@@ -85,7 +85,7 @@ Input size: 1920x1080
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
 
-Software: VapourSynth R57, Windows Server 2019, `num_streams=16`
+Software: VapourSynth R57, Windows Server 2019
 
 Input size: 1920x1080
 
@@ -97,13 +97,13 @@ Input size: 1920x1080
 #### FP32
 | Model | [1] ov-cpu  |
 |:-----:|:-----------:|
-| xsx2  | 1.48 / 5239 |
+| xsx2  | 1.49 / 16751 |
 
 
 ## EPYC Milan
 Hardware: EPYC Milan 32C64T @2.55 GHz
 
-Software: VapourSynth R57, Windows Server 2019, `num_streams=16`
+Software: VapourSynth R57, Windows Server 2019
 
 Input size: 1920x1080
 ### Backends
@@ -112,6 +112,6 @@ Input size: 1920x1080
 ### Performance
 
 #### FP32
-| Model | [1] ov-cpu  |
-|:-----:|:-----------:|
-| xsx2  | 0.52 / 5257 |
+| Model | [1] ov-cpu   |
+|:-----:|:------------:|
+| xsx2  | 0.53 / 16750 |
