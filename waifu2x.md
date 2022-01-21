@@ -95,7 +95,7 @@ Input size: 1920x1080
 
 
 ## Tesla A10
-Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23, the GPU clocks at max frequency.
 
 Input size: 1920x1080
 
@@ -119,7 +119,9 @@ Input size: 1920x1080
 | cunet      | 3.26 / 10017 | N/A         | N/A                 |
 
 
-## Icelake Server 32C64T @2.90 GHz
+## Icelake Server
+Hardware: Xeon Icelake Server 32C64T @2.90 GHz
+
 Software: VapourSynth R57, Windows Server 2019
 
 Input size: 1920x1080
@@ -139,7 +141,9 @@ Input size: 1920x1080
 | anime rgb  | 0.62 / 15578 | 0.048 / 1145 |
 
 
-## EPYC Milan 16C32T @2.55 GHz
+## EPYC Milan
+Hardware: EPYC Milan 16C32T @2.55 GHz
+
 Software: VapourSynth R57, Windows Server 2019
 
 Input size: 1920x1080
