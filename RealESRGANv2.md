@@ -1,4 +1,4 @@
-[RealESRGANv2](https://github.com/xinntao/Real-ESRGAN) is a practical image super-resolution neural network.
+[RealESRGANv2](https://github.com/xinntao/Real-ESRGAN) is a practical image super-resolution neural network that removes common image artifacts.
 
 Link:
  - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/RealESRGANv2_v1.7z
