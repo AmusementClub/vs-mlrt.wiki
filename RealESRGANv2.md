@@ -21,6 +21,7 @@ src = core.std.BlankClip(format=vs.RGBS)
 #  - GPU Backend.ORT_CUDA(device_id=0, cudnn_benchmark=True, num_streams=1, verbosity=2)
 #     - use device_id to select device
 #     - set cudnn_benchmark=False to reduce script reload latency when debugging, but with slight throughput performance penalty.
+#  - GPU Backend.TRT(fp16=True, device_id=0, num_streams=1): TensorRT runtime, the fastest NV GPU runtime.
 flt = RealESRGANv2(src, model=RealESRGANv2Model.animevideo_xsx2, backend=Backend.ORT_CUDA())
 ```
 
