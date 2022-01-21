@@ -6,4 +6,5 @@
 - Models
   - [waifu2x](waifu2x)
   - [DPIR](DPIR)
+  - [RealESRGANv2](RealESRGANv2)
 - Benchmark
