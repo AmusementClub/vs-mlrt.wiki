@@ -1,10 +1,10 @@
-[RealESRGANv2](https://github.com/xinntao/Real-ESRGAN/blob/master/docs/anime_video_model.md) is a image super-resolution neural network optimized for anime videos.
+[RealESRGANv2](https://github.com/xinntao/Real-ESRGAN) is a practical image super-resolution neural network.
 
 Link:
  - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/RealESRGANv2_v1.7z
 
 # Models
-Includes:
+Includes small models optimized for anime videos:
 - RealESRGANv2: requires RGB input
     - animevideo-xsx2, animevideo-xsx4 (2x / 4x upscaling)
 
