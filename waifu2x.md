@@ -38,6 +38,7 @@ src = core.std.BlankClip(format=vs.RGBS)
 #  - GPU Backend.ORT_CUDA(device_id=0, cudnn_benchmark=True, num_streams=1, verbosity=2)
 #     - use device_id to select device
 #     - set cudnn_benchmark=False to reduce script reload latency when debugging, but with slight throughput performance penalty.
+#  - GPU Backend.TRT(fp16=True, device_id=0, num_streams=1): TensorRT runtime, the fastest NV GPU runtime.
 flt = Waifu2x(src, noise=-1, scale=2, model=Waifu2xModel.upconv_7_anime_style_art_rgb, backend=Backend.ORT_CUDA())
 ```
 
