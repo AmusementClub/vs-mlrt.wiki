@@ -95,7 +95,7 @@ Input size: 1920x1080
 
 
 ## Tesla A10
-Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23, the GPU clocks at max frequency.
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23, lock the GPU clocks at max frequency.
 
 Input size: 1920x1080
 
