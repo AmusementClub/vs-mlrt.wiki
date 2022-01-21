@@ -91,14 +91,13 @@ Input size: 1920x1080
 
 ### Backends
 1. vs-mlrt v6
-2. vs-realesrgan v2.0.0, PyTorch 1.10.1, NumPy [`1.21.5+mkl`](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 
 ### Performance
 
 #### FP32
-| Model | [1] ov-cpu   | [2] pytorch  |
-|:-----:|:------------:|:------------:|
-| xsx2  | 1.49 / 16751 | 0.064 / 2883 |
+| Model | [1] ov-cpu   |
+|:-----:|:------------:|
+| xsx2  | 1.49 / 16751 |
 
 
 ## EPYC Milan
