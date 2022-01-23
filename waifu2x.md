@@ -122,6 +122,31 @@ Input size: 1920x1080
 | cunet      | 3.26 / 10017 | N/A         | N/A                 | 0.78 / 8011 (540p patch) |
 
 
+## Tesla A100
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+
+### Performance
+
+#### FP32
+| Model      | [1] ort-cuda | [1] trt     | [1] trt (2 streams) |
+|:----------:|:------------:|:-----------:|:-------------------:|
+| upconv7    | 17.3 / 9827  | 20.0 / 5713 | 27.2 / 10051        |
+| upresnet10 | N/A          | N/A         | N/A                 |
+| cunet      | N/A          | N/A         | N/A                 |
+
+#### FP16
+| Model      | [1] ort-cuda | [1] trt     | [1] trt (2 streams) |
+|:----------:|:------------:|:-----------:|:-------------------:|
+| upconv7    | 18.3 / 6111  | 32.8 / 4539 | 57.3 / 7719         |
+| upresnet10 | N/A          | N/A         | N/A                 |
+| cunet      | N/A          | N/A         | N/A                 |
+
+
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
 
