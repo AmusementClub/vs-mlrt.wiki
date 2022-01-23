@@ -39,7 +39,7 @@ Device memory:
 - GPU: device memory including context
 
 ## RTX 3090
-Software: VapourSynth R57, Windows 10 LTSC 21H2, Graphics Driver 511.23
+Software: VapourSynth R57, Windows 10 LTSC 2021, Graphics Driver 511.23.
 
 Input size: 1920x1080
 
@@ -60,8 +60,30 @@ Input size: 1920x1080
 | xsx2  | 10.6 / 2042  | 11.7 / 2041 | 21.6 / 2926         | 3.43 / 4753 |
 
 
+## RTX 2080 Ti
+Software: VapourSynth R57, Windows 10 LTSC 2021, Graphics Driver 511.23.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. vs-realesrgan v2.0.0, PyTorch 1.10.1+cu113
+
+### Performance
+
+#### FP32
+| Model | [1] ort-cuda | [1] trt     | [2] cuda    |
+|:-----:|:------------:|:-----------:|:-----------:|
+| xsx2  | 3.24 / 2302  | 3.91 / 1816 | 2.63 / 6804 |
+
+#### FP16
+| Model | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [2] cuda    |
+|:-----:|:------------:|:-----------:|:-------------------:|:-----------:|
+| xsx2  | 4.84 / 2558  | 7.50 / 1299 | 11.8 / 1947         | 3.16 / 4296 |
+
+
 ## Tesla V100
-Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23.
 
 Input size: 1920x1080
 
