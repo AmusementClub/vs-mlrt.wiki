@@ -55,6 +55,30 @@ Measurements: FPS / Device Memory (GB)
 Device memory:
 - GPU: device memory including context
 
+## RTX 3090
+Software: VapourSynth R57, Windows 10 LTSC, Graphics Driver 511.23
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. vs-dpir v1.7.1, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
+
+### Performance
+
+#### FP32
+| Model | [1] ort-cuda | [1] trt     | [2] cuda     | [2] trt     |
+|:-----:|:-------------|:-----------:|:------------:|:-----------:|
+| gray  | 2.46 / 5947  | 2.95 / 4157 | 2.34 / 12015 | 2.43 / 4300 |
+| color | 2.30 / 5979  | 2.75 / 4187 | 2.13 / 12031 | 2.12 / 4384 |
+
+#### FP16
+| Model | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [2] cuda     | [2] trt      |
+|:-----:|:-------------|:-----------:|:-------------------:|:------------:|:------------:|
+| gray  | 3.67 / 3777  | 9.60 / 3585 | 10.6 / 5430         | 3.47 / 11751 | 7.18 / 4015  |
+| color | 3.26 / 3817  | 8.65 / 3619 | 10.5 / 5492         | 3.02 / 11765 | 5.67 / 4277  |
+
+
 ## Tesla V100
 Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
 
