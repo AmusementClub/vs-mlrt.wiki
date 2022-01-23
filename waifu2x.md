@@ -70,7 +70,7 @@ Device memory:
 - GPU: device memory including context
 
 ## RTX 3090
-Software: VapourSynth R57, Windows 10 LTSC 21H2, Graphics Driver 511.23
+Software: VapourSynth R57, Windows 10 LTSC 2021, Graphics Driver 511.23.
 
 Input size: 1920x1080
 
@@ -95,8 +95,35 @@ Input size: 1920x1080
 | cunet      | 3.55 / 10172 | N/A         | N/A                 | 0.91 / 7696  |
 
 
+## RTX 2080 Ti
+Software: VapourSynth R57, Windows 10 LTSC 2021, Graphics Driver 511.23.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. VapourSynth-Waifu2x-caffe r14
+3. vapoursynth-waifu2x-ncnn-vulkan r4
+
+### Performance
+
+#### FP32
+| Model      | [1] ort-cuda             | [1] trt     | [2] caffe (540p patch)   | [3] vulkan (540p patch)  |
+|:----------:|:------------------------:|:-----------:|:------------------------:|:------------------------:|
+| upconv7    | 4.36 / 5922              | 4.73 / 5072 | 1.08 / 3159              | 1.40 / 10568             |
+| upresnet10 | 3.31 / 5150              | N/A         | 1.03 / 7280              | N/A                      |
+| cunet      | 1.77 / 5170 (540p patch) | N/A         | 0.73 / 6957 (360p patch) | 0.60 / 6992 (360p patch) |
+
+#### FP16
+| Model      | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [3] vulkan (540p patch) |
+|:----------:|:------------:|:-----------:|:-------------------:|:-----------------------:|
+| upconv7    | 5.84 / 5278  | 11.9 / 3055 | 19.2 / 5263         | 2.60 / 5438             |
+| upresnet10 | 5.14 / 5148  | N/A         | N/A                 | N/A                     |
+| cunet      | 1.64 / 9502  | N/A         | N/A                 | 0.88 / 7686             |
+
+
 ## Tesla V100
-Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23.
 
 Input size: 1920x1080
 
@@ -176,7 +203,7 @@ Input size: 1920x1080
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
 
-Software: VapourSynth R57, Windows Server 2019
+Software: VapourSynth R57, Windows Server 2019.
 
 Input size: 1920x1080
 
@@ -198,7 +225,7 @@ Input size: 1920x1080
 ## EPYC Milan
 Hardware: EPYC Milan 32C64T @2.55 GHz
 
-Software: VapourSynth R57, Windows Server 2019
+Software: VapourSynth R57, Windows Server 2019.
 
 Input size: 1920x1080
 
