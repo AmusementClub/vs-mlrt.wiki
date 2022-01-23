@@ -69,6 +69,32 @@ Device memory:
 - CPU: private memory including VapourSynth
 - GPU: device memory including context
 
+## RTX 3090
+Software: VapourSynth R57, Windows 10 LTSC, Graphics Driver 511.23
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. vapoursynth-waifu2x-ncnn-vulkan r4
+
+### Performance
+
+#### FP32
+| Model      | [1] ort-cuda | [1] trt     | [2] vulkan (540p patch) |
+|:----------:|:------------:|:-----------:|:-----------------------:|
+| upconv7    | 6.12 / 6592  | 7.22 / 5694 | 2.83 / 10578            |
+| upresnet10 | 4.72 / 5820  | N/A         | N/A                     |
+| cunet      | 2.70 / 18624 | N/A         | 0.71 / 15082            |
+
+#### FP16
+| Model      | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [2] vulkan   |
+|:----------:|:------------:|:-----------:|:-------------------:|:------------:|
+| upconv7    | 7.64 / 6204  | 13.4 / 4652 | 25.4 / 7852         | 4.20 / 20750 |
+| upresnet10 | 6.38 / 5818  | N/A         | N/A                 | N/A          |
+| cunet      | 3.55 / 10172 | N/A         | N/A                 | 0.91 / 7696  |
+
+
 ## Tesla V100
 Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
 
