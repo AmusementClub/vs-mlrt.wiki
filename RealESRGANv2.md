@@ -82,6 +82,28 @@ Input size: 1920x1080
 | xsx2  | 7.16 / 3585  | 11.5 / 1881 | 12.1 / 2769         | 4.90 / 4585 |
 
 
+## Tesla A100
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23, lock the GPU clocks at max frequency.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. vs-realesrgan v2.0.0, PyTorch 1.10.1+cu113
+
+### Performance
+
+#### FP32
+| Model | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [1] trt (3 streams) | [2] cuda    |
+|:-----:|:------------:|:-----------:|:-------------------:|:-------------------:|:-----------:|
+| xsx2  | 11.4 / 3903  | 16.7 / 2167 | 20.3 / 3315         | 21.5 / 4463         | 7.00 / 7229 |
+
+#### FP16
+| Model | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [1] trt (3 streams) | [2] cuda    |
+|:-----:|:------------:|:-----------:|:-------------------:|:-------------------:|:-----------:|
+| xsx2  | 16.1 / 3647  | 28.8 / 1655 | 41.0 / 2295         | 46.0 / 2953         | 6.89 / 4701 |
+
+
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
 
