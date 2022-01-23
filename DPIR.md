@@ -56,7 +56,7 @@ Device memory:
 - GPU: device memory including context
 
 ## RTX 3090
-Software: VapourSynth R57, Windows 10 LTSC, Graphics Driver 511.23
+Software: VapourSynth R57, Windows 10 LTSC 21H2, Graphics Driver 511.23
 
 Input size: 1920x1080
 
