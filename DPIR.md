@@ -56,7 +56,7 @@ Device memory:
 - GPU: device memory including context
 
 ## RTX 3090
-Software: VapourSynth R57, Windows 10 LTSC 21H2, Graphics Driver 511.23
+Software: VapourSynth R57, Windows 10 LTSC 2021, Graphics Driver 511.23.
 
 Input size: 1920x1080
 
@@ -79,8 +79,32 @@ Input size: 1920x1080
 | color | 3.26 / 3817  | 8.65 / 3619 | 10.5 / 5492         | 3.02 / 11765 | 5.67 / 4277  |
 
 
+## RTX 2080 Ti
+Software: VapourSynth R57, Windows 10 LTSC 2021, Graphics Driver 511.23.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v6
+2. vs-dpir v1.7.1, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
+
+### Performance
+
+#### FP32
+| Model | [1] ort-cuda | [1] trt     | [2] cuda     | [2] trt     |
+|:-----:|:-------------|:-----------:|:------------:|:-----------:|
+| gray  | 1.68 / 5277  | 1.84 / 4004 | 1.67 / 6916  | 1.87 / 4163 |
+| color | 1.53 / 5309  | 1.66 / 4034 | 1.56 / 6942  | 1.71 / 4183 |
+
+#### FP16
+| Model | [1] ort-cuda | [1] trt     | [1] trt (2 streams) | [2] cuda    | [2] trt     |
+|:-----:|:-------------|:-----------:|:-------------------:|:-----------:|:-----------:|
+| gray  | 3.04 / 3619  | 6.18 / 2780 | 6.77 / 4531         | 3.07 / 6730 | 5.98 / 3249 |
+| color | 2.70 / 3659  | 5.64 / 2598 | 6.72 / 4274         | 2.65 / 6744 | 4.78 / 3261 |
+
+
 ## Tesla V100
-Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23
+Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23.
 
 Input size: 1920x1080
 
