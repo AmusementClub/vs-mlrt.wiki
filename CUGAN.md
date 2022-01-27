@@ -6,7 +6,7 @@ Link:
 # Models
 The models support upscaling by 2x/3x/4x and also denoising.
 - `scale`: 2 or 3 or 4
-- `noise`: -1, 0, 1, 2, 3 (like waifu2x)
+- `noise`: -1, 0, 1, 2, 3 (like waifu2x), 1/2 is only supported by `scale=2`.
 
 # `vsmlrt.py` wrapper Usage
 In order to simplify usage, we provided a Python wrapper module [vsmlrt](https://github.com/AmusementClub/vs-mlrt/blob/master/scripts/vsmlrt.py):
