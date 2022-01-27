@@ -35,3 +35,28 @@ Measurements: FPS / Device Memory (GB)
 Device memory:
 - CPU: private memory including VapourSynth
 - GPU: device memory including context
+
+## RTX 3090
+Software: VapourSynth R57, Windows 10 LTSC 2021, Graphics Driver 511.23.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v7
+2. Real-CUGAN [`7e77b85`](https://github.com/bilibili/ailab/tree/7e77bd850a4e389348c3f166ef142598b333d952/Real-CUGAN)
+
+### Performance
+
+#### FP32
+| Model | [1] ort-cuda             | [2] pytorch  |
+|:-----:|:------------------------:|:------------:|
+| 2x    | 3.30 / 10445             | 1.26 / 12932 |
+| 3x    | 1.52 / 9978 (540p patch) | 0.51 / 22464 |
+| 4x    | 1.96 / 18377             | 0.82 / 18200 |
+
+#### FP16
+| Model | [1] ort-cuda | [2] pytorch  |
+|:-----:|:------------:|:------------:|
+| 2x    | 4.27 / 10185 | 1.81 / 8338  |
+| 3x    | 1.61 / 19007 | 0.90 / 15690 |
+| 4x    | 2.30 / 10181 | 1.03 / 9820  |
