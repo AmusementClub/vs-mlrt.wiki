@@ -60,3 +60,23 @@ Input size: 1920x1080
 | 2x    | 4.27 / 10185 | 1.81 / 8338  |
 | 3x    | 1.61 / 19007 | 0.90 / 15690 |
 | 4x    | 2.30 / 10181 | 1.03 / 9820  |
+
+
+## EPYC Milan
+Hardware: EPYC Milan 32C64T @2.55 GHz
+
+Software: VapourSynth R57, Windows Server 2019.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v7
+
+### Performance
+
+#### FP32
+| Model | [1] ov-cpu    |
+|:-----:|:-------------:|
+| 2x    | 0.20 / 22627  |
+| 3x    | 0.094 / 40358 |
+| 4x    | 0.18 / 53174  |
