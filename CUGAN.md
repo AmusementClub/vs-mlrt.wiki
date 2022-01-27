@@ -1,4 +1,4 @@
-[Real-CUGAN](https://github.com/bilibili/ailab/tree/main/Real-CUGAN) is a super-resolution neural network for anime-style arts, based on the waifu2x-cunet network and trained by [bilibili](https://en.wikipedia.org/wiki/Bilibili) on millions of anime images with [RealESRGANv2](RealESRGANv2)-like approach.
+[Real-CUGAN](https://github.com/bilibili/ailab/tree/main/Real-CUGAN) is a super-resolution neural network for anime-style arts, based on the waifu2x-cunet network and trained by [bilibili](https://en.wikipedia.org/wiki/Bilibili) on millions of anime images with a [RealESRGANv2](RealESRGANv2)-like approach.
 
 Link:
  - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/cugan_v2.7z
