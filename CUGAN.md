@@ -9,7 +9,7 @@ The models support upscaling by 2x/3x/4x and also denoising.
 - `noise`: -1, 0, 1, 2, 3 (like waifu2x), 1/2 is only supported by `scale=2`.
 
 # `vsmlrt.py` wrapper Usage
-In order to simplify usage, we provided a Python wrapper module [vsmlrt](https://github.com/AmusementClub/vs-mlrt/blob/master/scripts/vsmlrt.py):
+In order to simplify usage, we provided a Python wrapper module [vsmlrt](https://github.com/AmusementClub/vs-mlrt/blob/master/scripts/vsmlrt.py) (release [v7](https://github.com/AmusementClub/vs-mlrt/releases/tag/v7) or above).
 ```python
 from vsmlrt import CUGAN, Backend
 
