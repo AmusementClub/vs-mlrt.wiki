@@ -13,7 +13,7 @@ In order to simplify usage, we provided a Python wrapper module [vsmlrt](https:/
 ```python
 from vsmlrt import CUGAN, Backend
 
-src = core.std.BlankClip(format=vs.RGBS)
+src = core.std.BlankClip(format=vs.RGBS) # only supports RGBS input formats
 
 # backend could be:
 #  - CPU Backend.OV_CPU(): the recommended CPU backend; generally faster than ORT-CPU.
