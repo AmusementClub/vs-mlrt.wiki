@@ -10,7 +10,7 @@ The goal of the project to provide highly-optimized AI inference runtime for Vap
 # Models
 
 The following models are available:
-- [waifu2x](waifu2x)
-- [DPIR](DPIR)
-- [RealESRGANv2](RealESRGANv2)
-- [Real-CUGAN](CUGAN)
+- [waifu2x](waifu2x): anime super-resolution / upscaling / denoising
+- [DPIR](DPIR): denoise/deblocking
+- [RealESRGANv2](RealESRGANv2): anime super-resolution / upscaling
+- [Real-CUGAN](CUGAN): anime super-resolution / upscaling / denoising
