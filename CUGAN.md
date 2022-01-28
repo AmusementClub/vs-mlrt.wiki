@@ -15,6 +15,9 @@ from vsmlrt import CUGAN, Backend
 
 src = core.std.BlankClip(format=vs.RGBS) # only supports RGBS input formats
 
+# clamp src to be safe as out of range values will produce large negative output.
+src = core.akarin.Expr(src, "x 0 1 clamp")
+
 # backend could be:
 #  - CPU Backend.OV_CPU(): the recommended CPU backend; generally faster than ORT-CPU.
 #  - CPU Backend.ORT_CPU(num_streams=1, verbosity=2): vs-ort cpu backend.
@@ -27,7 +30,8 @@ flt = CUGAN(src, noise=-1, scale=2, backend=Backend.ORT_CUDA())
 
 
 # Notes
-Due to issues in TensorRT, Turing/Ampere cards can't use the vs-trt backend. vs-ort cuda is fine.
+1. Make sure your RGBS input to CUGAN is within `[0,1]` range. Out of range values will trip the NN into producing large negative values.
+2. Due to issues in TensorRT, Turing/Ampere cards can't use the vs-trt backend. vs-ort cuda is fine.
 
 # Benchmarking
 Measurements: FPS / Device Memory (GB)
