@@ -16,3 +16,5 @@ However, sometimes errors may be raised, and the code defining the network struc
 Common fixes includes:
 - `torch.nn.functional.pad(x, -4, -4, -4, -4)` => `x[..., 4:-4, 4:-4]`
 - remove `x.shape` / `x.size()`
+
+Sometimes it is hard to convert. This may occur due to the lack of support (e.g. [GridSample](https://github.com/onnx/onnx/blob/main/docs/Operators.md#GridSample) in common video models, [deformable convolution](https://github.com/HolyWu/vs-basicvsrpp/blob/00761587db4f2c755c979a87e1be188531263841/vsbasicvsrpp/basicvsr_pp.py#L8) in basicvsr++). Sometimes the backend may be erroneous (e.g. TensorRT in dealing with slicing).
