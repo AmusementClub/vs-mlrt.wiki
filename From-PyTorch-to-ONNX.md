@@ -3,12 +3,20 @@
 Given any PyTorch model loaded in Python with type `torch.nn.Module` (different models may have to be loaded in different ways), the conversion to the ONNX format is sometimes as easy as follows:
 ```python3
 # https://github.com/onnx/onnx/issues/654
-dynamic_axes = {'input': {0:'batch_size', 2:'width', 3:'height'}, 'output': {0:'batch_size' , 2:'width', 3:'height'}}
+dynamic_axes = {
+    'input': {0:'batch_size', 2:'width', 3:'height'},
+    'output': {0:'batch_size' , 2:'width', 3:'height'}
+}
 
 channels = 3
 input = torch.ones(1, channels, 64, 64)
 
-torch.export(model, input, "output.onnx", input_names=["input"], dynamic_axes=dynamic_axes, opset_version=14)
+torch.export(
+    model, input, "output.onnx",
+    input_names=["input"],
+    dynamic_axes=dynamic_axes,
+    opset_version=14
+)
 ```
 
 However, sometimes errors may be raised, and the code defining the network structure has to be modified.
