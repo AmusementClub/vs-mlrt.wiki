@@ -77,7 +77,7 @@ Input size: 1920x1080
 ### Backends
 1. vs-mlrt v6
 2. vapoursynth-waifu2x-ncnn-vulkan r4
-3. vs-mlrt v8
+3. vs-mlrt v8 (driver 511.79)
 
 ### Performance
 
