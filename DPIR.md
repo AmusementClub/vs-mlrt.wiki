@@ -63,7 +63,7 @@ Input size: 1920x1080
 ### Backends
 1. vs-mlrt v6
 2. vs-dpir v1.7.1, PyTorch 1.10.1+cu113, TensorRT 8.2.2, torch2trt [`2732b35`](https://github.com/NVIDIA-AI-IOT/torch2trt/tree/2732b35ac4dbe3d6e93cd74910af4e4729f1d93b)
-3. vs-mlrt v8
+3. vs-mlrt v8 (driver 511.79)
 
 ### Performance
 
