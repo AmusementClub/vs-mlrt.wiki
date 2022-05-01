@@ -176,7 +176,28 @@ Input size: 1920x1080
 | cunet      | 3.26 / 10017 | N/A         | N/A                 | 0.78 / 8011 (540p patch) |
 
 
-## Tesla A100
+## Tesla A10G
+Software: VapourSynth R58, Windows Server 2022, Graphics Driver 511.65, lock the GPU clocks at max frequency.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v8
+
+### Performance
+
+#### FP32
+| Model      | [1] trt     |
+|:----------:|:-----------:|
+| upconv7    | 7.20 / 5668 |
+
+#### FP16
+| Model      | [1] trt     | [1] trt (2 streams) |
+|:----------:|:-----------:|:-------------------:|
+| upconv7    | 16.4 / 2255 | 22.2 / 3981         |
+
+
+## Tesla A100 (PCIe, 40 GB)
 Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23.
 
 Input size: 1920x1080
