@@ -152,6 +152,28 @@ Input size: 1920x1080
 | gray  | 3.73 / 3621  | 6.67 / 3437 | 6.33 / 5285         | 3.72 / 11853 | 6.17 / 4079 |
 | color | 3.65 / 3661  | 6.26 / 3423 | 6.32 / 5277         | 3.45 / 11597 | 5.25 / 4103 |
 
+## Tesla A10G
+Software: VapourSynth R58, Windows Server 2022, Graphics Driver 511.65, lock the GPU clocks at max frequency.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v8
+
+### Performance
+
+#### FP32
+| Model | [1] trt     |
+|:-----:|:------------|
+| gray  | 2.75 / 4285 |
+| color | 2.70 / 4317 |
+
+#### FP16
+| Model | [1] trt     |
+|:-----:|::----------:|
+| gray  | 7.00 / 2336 |
+| color | 6.80 / 2368 |
+
 
 ## Tesla A100
 Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23.
