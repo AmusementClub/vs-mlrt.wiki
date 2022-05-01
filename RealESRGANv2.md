@@ -149,7 +149,7 @@ Input size: 1920x1080
 | xsx2  | 13.0 / 1525 | 14.8 / 2401         |
 
 
-## Tesla A100
+## Tesla A100 (PCIe, 40 GB)
 Software: VapourSynth R57, Windows Server 2019, Graphics Driver 511.23.
 
 Input size: 1920x1080
