@@ -36,7 +36,7 @@ src = core.std.BlankClip(format=vs.RGBS) # or vs.GRAYS for gray only models
 flt = DPIR(src, strength=5, model=DPIRModel.drunet_color, tiles=2, backend=Backend.ORT_CUDA())
 ```
 
-If you want to use variable strength, you can also pass a GRAYS clip as `strength` parameter that has the same dimension as the input clip where each pixel stores the DPIR strength for that pixel.
+If you want to use variable strength, you can also pass a GRAYS or GRAY8 clip as `strength` parameter that has the same dimension as the input clip where each pixel stores the DPIR strength for that pixel.
 
 # Raw Model Usage
 ```python
