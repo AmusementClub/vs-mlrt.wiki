@@ -33,7 +33,7 @@ Arguments:
  - `string network_path`: the path to the network in ONNX format.
  - `int[] overlap`: some networks (e.g. [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network)) support arbitrary input shape where other networks might only support fixed input shape and the input clip must be processed in tiles. The `overlap` argument specifies the overlapping (horizontal and vertical, or both, in pixels) between adjacent tiles to minimize boundary issues. Please refer to network specific docs on the recommended overlapping size.
  - `int[] tilesize`: Even for CNN where arbitrary input sizes could be supported, sometimes the network does not work well for the entire range of input dimensions, and you have to limit the size of each tile. This parameter specify the tile size (horizontal and vertical, or both, including the overlapping). Please refer to network specific docs on the recommended tile size.
- - `string device`: Specifies the device to run the inference on. Currently only `"CPU"` is supported, which is also the default.
+ - `string device`: Specifies the device to run the inference on. Currently `"CPU"` and `"GPU"` are supported. `"GPU"` requires Intel graphics (Broadwell+ processors with Gen8+ integrated GPUs or Xe discrete GPUs) with compatible graphics driver and compute runtime.
  - `bint builtin`: whether to load the model from the VS plugins directory, see also `builtindir`.
  - `string builtindir`: the model directory under VS plugins directory for builtin models, default "models".
  - `bint fp16`: whether to quantize model to fp16 for faster and memory efficient computation.
