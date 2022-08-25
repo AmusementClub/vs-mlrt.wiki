@@ -197,3 +197,19 @@ Input size: 1920x1080
 |:-----:|:-------------|:-----------:|:-------------------:|:------------:|:------------:|
 | gray  | 10.1 / 3683  | 18.9 / 3015 | 20.5 / 4603         | 9.67 / 11709 | 14.6 / 3679  |
 | color | 9.55 / 3723  | 17.7 / 3041 | 20.3 / 4657         | 7.65 / 11713 | 10.5 / 3691  |
+
+
+## Tesla A100 (SXM4, 80 GB)
+Software: VapourSynth [R57-A4](https://github.com/AmusementClub/vapoursynth-classic/releases/tag/R57.A4), Windows Server 2022, Graphics Driver 516.94.
+
+Input size: 1920x1080
+
+### Backends
+1. vs-mlrt v9
+
+### Performance
+
+#### FP16
+| Model | [1] trt     | [1] trt (2 streams) |
+|:-----:|:-----------:|:-------------------:|
+| color | 20.5 / 2022 | 24.3 / 3325         |
