@@ -29,7 +29,7 @@ flt = RIFE(src, model=RIFEModel.v4_4, backend=Backend.ORT_CUDA())
 # Raw Model Usage
 ```python
 src = core.std.BlankClip(width=1920, height=1088, format=vs.RGBS)
-flt = core.ov.Model(src, "rife/rife_v4.4.onnx")
+flt = core.ort.Model(src, "rife/rife_v4.4.onnx")
 ```
 
 # Benchmarking
