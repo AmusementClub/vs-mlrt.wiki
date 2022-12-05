@@ -63,7 +63,7 @@ flt = core.ov.Model(src.fmtc.resample(scale=2, kernel="bicubic", a1=0, a2=0.5), 
 
 
 # Benchmarking
-Measurements: FPS / Device Memory (GB)
+Measurements: FPS / Device Memory (MB)
 
 Device memory:
 - CPU: private memory including VapourSynth
