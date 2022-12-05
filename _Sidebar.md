@@ -8,3 +8,4 @@
   - [DPIR](DPIR)
   - [RealESRGANv2](RealESRGANv2)
   - [Real-CUGAN](CUGAN)
+  - [RIFE](RIFE)
