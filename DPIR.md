@@ -50,7 +50,7 @@ DPIR is a huge network and it is extremely slow when running on CPU (e.g. for 36
 
 
 # Benchmarking
-Measurements: FPS / Device Memory (GB)
+Measurements: FPS / Device Memory (MB)
 
 Device memory:
 - GPU: device memory including context
