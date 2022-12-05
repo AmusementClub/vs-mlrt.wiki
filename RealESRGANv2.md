@@ -32,7 +32,7 @@ flt = core.ov.Model(src, "RealESRGANv2/RealESRGANv2-animevideo-xsx2")
 ```
 
 # Benchmarking
-Measurements: FPS / Device Memory (GB)
+Measurements: FPS / Device Memory (MB)
 
 Device memory:
 - CPU: private memory including VapourSynth
