@@ -34,7 +34,7 @@ flt = CUGAN(src, noise=-1, scale=2, backend=Backend.ORT_CUDA())
 2. Due to issues in TensorRT, Turing/Ampere cards can't use the vs-trt backend. vs-ort cuda is fine.
 
 # Benchmarking
-Measurements: FPS / Device Memory (GB)
+Measurements: FPS / Device Memory (MB)
 
 Device memory:
 - CPU: private memory including VapourSynth
