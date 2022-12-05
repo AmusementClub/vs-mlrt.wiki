@@ -14,3 +14,4 @@ The following models are available:
 - [DPIR](DPIR): denoise/deblocking
 - [RealESRGANv2](RealESRGANv2): anime super-resolution / upscaling
 - [Real-CUGAN](CUGAN): anime super-resolution / upscaling / denoising
+- [RIFE](RIFE): video frame interpolation
