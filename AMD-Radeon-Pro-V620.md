@@ -1,4 +1,4 @@
-RDNA2, Navi 21, 4608 shaders @2390 MHz, MxGPU, PCIe x16 4.0
+RDNA2, Navi 21, 4608 shaders @2390 MHz, MxGPU, PCIe x16 4.0, PCI device id 73ae
 
 ## Benchmark
 
