@@ -18,4 +18,5 @@ The following models are available:
 
 # Device-specific benchmarks
 
+- [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
 - [AMD Radeon Pro V620](AMD-Radeon-Pro-V620)
