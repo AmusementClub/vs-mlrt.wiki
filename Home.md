@@ -15,3 +15,7 @@ The following models are available:
 - [RealESRGANv2](RealESRGANv2): anime super-resolution / upscaling
 - [Real-CUGAN](CUGAN): anime super-resolution / upscaling / denoising
 - [RIFE](RIFE): video frame interpolation
+
+# Device-specific benchmarks
+
+- [AMD Radeon Pro V620](AMD-Radeon-Pro-V620)
