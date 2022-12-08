@@ -19,6 +19,7 @@ Measurements: FPS / Device Memory (MB)
 | waifu2x upresnet10                      |  0.93 /  3354.2  |  0.95 /  6664.9 |
 | waifu2x cunet / cugan                   |  0.92 / 12047    |  0.96 / 24044   |
 | realesrgan                              |  4.03 /  2666.8  |  4.44 /  5290.0 |
+| rife                                    |              N/A |             N/A |
 | anime-segmentation/isnet_is (1920x1088) | 16.89 /  1389.0  | 20.23 /  2359.0 |
 | oidn/oidn (1920x1088)                   | 16.02 /  2704.4  | 18.66 /  5357.0 |
 | ppocr/ml_PP-OCRv3_det (1920x1088)       | 25.37 /   241.5  | 31.55 /   439.5 |
