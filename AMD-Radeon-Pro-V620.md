@@ -1,4 +1,4 @@
-RDNA2, 4608 shaders @2390 MHz
+RDNA2, 4608 shaders @2390 MHz, PCIe x16 4.0
 
 ## Benchmark
 
