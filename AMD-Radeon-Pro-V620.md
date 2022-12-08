@@ -7,7 +7,7 @@ RDNA2, 4608 shaders @2390 MHz
 - Windows Server 2019
 - Python 3.11.0, vapoursynth-classic R57.A6
 
-#### FP16
+#### NCNN_VK FP16
 1920x1080 rgbs
 
 Measurements: FPS / Device Memory (MB)
