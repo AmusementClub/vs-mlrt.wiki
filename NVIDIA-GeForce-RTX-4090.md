@@ -6,6 +6,7 @@ Thanks to [@MysteryDove](https://github.com/MysteryDove)
 
 ### vsmlrt v12
 - processor clock @ 2860 MHz
+- memory clock @ 1406.25 MHz
 - driver 527.56
 - Windows 11 21H2
 - VapourSynth R57
