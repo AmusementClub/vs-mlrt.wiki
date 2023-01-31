@@ -14,4 +14,4 @@
   - [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
   - [AMD Radeon Pro V620](AMD-Radeon-Pro-V620)
   - [Intel Arc A380](Intel-Arc-A380)
-  - [Intel Xeon Platinum 8480+](Intel-Xeon-Platinum-8480-)
+  - [Intel Xeon Platinum 8480+](Intel-Xeon-Platinum-8480)
