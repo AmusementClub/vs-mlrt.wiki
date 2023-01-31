@@ -1,4 +1,4 @@
-Golden Cove, 56 cores, hyper-threading and amx enabled
+Sapphire Rapids, Golden Cove XCC, 56 cores, hyper-threading and amx enabled
 
 ## Benchmark
 
