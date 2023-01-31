@@ -6,7 +6,8 @@ Golden Cove, 56 cores, hyper-threading and amx enabled
 - openvino 2023.0.0.dev20230119
 - linux 5.15
 
-**Measured using openvino's `benchmark_app`**.
+**Measured using openvino's `benchmark_app`**:
+- `numactl --cpubind=0 --membind=0 python3 benchmark_app.py -hint none -nthreads 56 -nstreams 1 -m waifu2x/upconv_7_anime_style_art_rgb/scale2.0x_model.onnx -shape "input[1,3,1080,1920]" -ip f32 -op f32 -infer_precision CPU:bf16`
 
 #### OV_CPU
 1920x1080 rgbs
