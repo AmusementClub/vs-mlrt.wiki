@@ -15,8 +15,8 @@ from vsmlrt import CUGAN, Backend
 
 src = core.std.BlankClip(format=vs.RGBS) # only supports RGBS input formats
 
-# clamp src to be safe as out of range values will produce large negative output.
-src = core.akarin.Expr(src, "x 0 1 clamp")
+# (deprecated) clamp src to be safe as out of range values will produce large negative output.
+# src = core.akarin.Expr(src, "x 0 1 clamp")
 
 # backend could be:
 #  - CPU Backend.OV_CPU(): the recommended CPU backend; generally faster than ORT-CPU.
