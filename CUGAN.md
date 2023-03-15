@@ -28,11 +28,6 @@ src = core.std.BlankClip(format=vs.RGBS) # only supports RGBS input formats
 flt = CUGAN(src, noise=-1, scale=2, backend=Backend.ORT_CUDA())
 ```
 
-
-# Notes
-1. Make sure your RGBS input to CUGAN is within `[0,1]` range. Out of range values will trip the NN into producing large negative values.
-2. Due to issues in TensorRT, Turing/Ampere cards can't use the vs-trt backend. vs-ort cuda is fine.
-
 # Benchmarking
 Measurements: FPS / Device Memory (MB)
 
