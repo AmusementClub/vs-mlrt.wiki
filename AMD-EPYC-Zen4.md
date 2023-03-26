@@ -9,6 +9,8 @@ Zen4, Genoa, 32C64T @3.40 GHz
 #### OV_CPU
 1920x1080 rgbs
 
+`num_streams=1, num_threads=64`
+
 Measurements: FPS
 
 | model                                    |   FP32 |     BF16     |
