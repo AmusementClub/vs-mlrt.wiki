@@ -18,6 +18,8 @@ Measurements: FPS
 | dpir                                     |  0.39  |         0.80 |
 | waifu2x upconv7                          |  0.40* | 0.79* ~ 2.01 |
 | waifu2x cunet / cugan                    |  0.83  |         1.45 |
+| waifu2x swin_unet_art                    |  0.26  |         0.62 |
+| realesrgan v2                            |  1.21  |         2.72 |
 | rife (v4.4, implementation=1, 1920x1088) | 14.3   |        21.5  |
 
 *: underutilization
