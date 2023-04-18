@@ -2,6 +2,7 @@
 
 Link:
  - (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20211209/waifu2x_v3.7z
+ - (`swin_unet`) https://github.com/AmusementClub/vs-mlrt/releases/download/external-models/waifu2x_swin_unet_v3.7z
 
 # Models
 Includes all known publicly available waifu2x models:
