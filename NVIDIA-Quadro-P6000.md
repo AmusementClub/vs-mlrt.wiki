@@ -1,9 +1,9 @@
-Pascal, GP102, 3840 shaders, PCIe x16 3.0
+Pascal, GP102, 3840 shaders, PCIe x16 3.0, ECC disabled
 
 ## Benchmark
 
 ### vsmlrt v13.2
-- Driver 535.98
+- Driver 535.98 (WDDM)
 - Windows Server 2022
 - Python 3.11.4
 - VapourSynth-Classic R57.A8
