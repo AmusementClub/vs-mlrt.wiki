@@ -19,6 +19,7 @@ The following models are available:
 # Device-specific benchmarks
 
 - [NVIDIA GeForce RTX 4090](NVIDIA-GeForce-RTX-4090)
+- [NVIDIA Quadro P6000](NVIDIA-Quadro-P6000)
 - [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
 - [AMD Radeon Pro V620](AMD-Radeon-Pro-V620)
 - [AMD EPYC Zen4](AMD-EPYC-Zen4)
