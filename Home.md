@@ -24,4 +24,6 @@ The following models are available:
 - [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
 - [AMD EPYC Zen4](AMD-EPYC-Zen4)
 - [Intel Arc A380](Intel-Arc-A380)
+- [Intel Arc A770](Intel-Arc-A770)
+- [Intel Data Center GPU Flex 170](Intel-Data-Center-GPU-Flex-170)
 - [Intel Xeon Sapphire Rapids](Intel-Xeon-Sapphire-Rapids)
