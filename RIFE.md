@@ -1,10 +1,10 @@
 [RIFE](https://github.com/hzwer/Practical-RIFE) is a Real-time Intermediate Flow Estimation algorithm for video frame interpolation. It supports arbitrary-timestep interpolation between a pair of inputs.
 
 Link:
-- (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20220923/rife_v4.7z
+- (stable) https://github.com/AmusementClub/vs-mlrt/releases/download/model-20220923/rife_v5.7z
 
 Includes these models:
-  - v4.0, v4.2, v4.3, v4.4, v4.5, v4.6: RGB frame interpolation
+  - v4.0, v4.2, v4.3, v4.4, v4.5, v4.6, v4.7: RGB frame interpolation
 
 # Requirements & Parameters
 1. `block_w` and `block_h` (tile size) must be multiples of `32 / scale`.
