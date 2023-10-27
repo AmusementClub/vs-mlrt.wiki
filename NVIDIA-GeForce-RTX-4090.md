@@ -37,9 +37,7 @@ Measurements: FPS / Device Memory (MB)
 
 Measurements: FPS / Device Memory (MB)
 
-|      config     |       TRT      |
-|:---------------:|:--------------:|
-| fp16, 1  stream | 4.91 /  7399.8 |
-| fp16, 2 streams | 5.40 / 14351   |
-| bf16, 1  stream | 4.70 /  7797.1 |
-| bf16, 2 streams | 5.10 / 15142   |
+| precision |  TRT 1 stream | TRT 2 streams |
+|:---------:|:-------------:|:-------------:|
+|    fp16   | 4.91 / 7399.8 |  5.40 / 14351 |
+|    bf16   | 4.70 / 7797.1 |  5.10 / 15142 |
