@@ -224,6 +224,8 @@ Input size: 1920x1080
 
 
 ## Tesla A100 (SXM4, 80 GB)
+
+### test1
 Software: VapourSynth [R57-A4](https://github.com/AmusementClub/vapoursynth-classic/releases/tag/R57.A4), Windows Server 2022, Graphics Driver 516.94.
 
 Input size: 1920x1080
@@ -239,6 +241,25 @@ Input size: 1920x1080
 | upconv7    | 30.4 / 2359 | 57.4 / 4037         |
 | cunet      | 19.4 / 4647 | 26.9 / 8558         |
 
+### test2
+- vsmlrt v14.test2
+- driver 545.84
+- Windows Server 2022
+- VapourSynth-classic R57.A8
+
+#### Waifu2x.swin_unet_art
+1920x1080 rgbs
+
+Measurements: FPS / Device Memory (MB)
+
+|      config     |       TRT      |
+|:---------------:|:--------------:|
+| fp16, 1  stream | 5.43 /  7623.5 |
+| fp16, 2 streams | 5.77 / 14742   |
+| fp16, 3 streams | 5.84 / 21857   |
+| bf16, 1  stream | 4.69 /  8058.3 |
+| bf16, 2 streams | 4.92 / 15591   |
+| bf16, 3 streams | 4.98 / 23124   |
 
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
