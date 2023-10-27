@@ -35,9 +35,11 @@ Measurements: FPS / Device Memory (MB)
 #### Waifu2x.swin_unet_art
 1920x1080 rgbs
 
+PSNR is tested on a private set of samples compared to FP32.
+
 Measurements: FPS / Device Memory (MB)
 
-| precision |  TRT 1 stream | TRT 2 streams |
-|:---------:|:-------------:|:-------------:|
-|    fp16   | 4.91 / 7399.8 |  5.40 / 14351 |
-|    bf16   | 4.70 / 7797.1 |  5.10 / 15142 |
+| precision |  TRT 1 stream | TRT 2 streams | PSNR |
+|:---------:|:-------------:|:-------------:|:----:|
+|    fp16   | 4.91 / 7399.8 |  5.40 / 14351 | 65.3 |
+|    bf16   | 4.70 / 7797.1 |  5.10 / 15142 | 53.7 |
