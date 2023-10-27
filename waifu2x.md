@@ -252,14 +252,10 @@ Input size: 1920x1080
 
 Measurements: FPS / Device Memory (MB)
 
-|      config     |       TRT      |
-|:---------------:|:--------------:|
-| fp16, 1  stream | 5.43 /  7623.5 |
-| fp16, 2 streams | 5.77 / 14742   |
-| fp16, 3 streams | 5.84 / 21857   |
-| bf16, 1  stream | 4.69 /  8058.3 |
-| bf16, 2 streams | 4.92 / 15591   |
-| bf16, 3 streams | 4.98 / 23124   |
+| precision |  TRT 1 stream | TRT 2 streams | TRT 3 streams |
+|:---------:|:-------------:|:-------------:|:-------------:|
+|    fp16   | 5.43 / 7623.5 | 5.77 / 14742  | 5.84 / 21857  |
+|    bf16   | 4.69 / 8058.3 | 4.92 / 15591  | 4.98 / 23124  | 
 
 ## Icelake Server
 Hardware: Xeon Icelake Server 32C64T @2.90 GHz
