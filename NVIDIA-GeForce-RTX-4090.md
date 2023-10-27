@@ -26,3 +26,20 @@ Measurements: FPS / Device Memory (MB)
 | cugan                      |    6.869 / 8719   |  20.511 / 5490 |  24.018 / 9579 |
 | realesrgan                 |   14.188 / 2346   |  28.518 / 2080 |  35.771 / 2970 |
 | rife (1920x1088, model=44) |   95.52  / 1609   | 138.513 / 1319 | 208.345 / 1653 |
+
+### vsmlrt v14.test2
+- driver 545.84
+- Windows 10 22H2
+- VapourSynth-classic R57.A8
+
+#### Waifu2x.swin_unet_art
+1920x1080 rgbs
+
+Measurements: FPS / Device Memory (MB)
+
+|      config     |       TRT      |
+|:---------------:|:--------------:|
+| fp16, 1  stream | 4.91 /  7399.8 |
+| fp16, 2 streams | 5.40 / 14351   |
+| bf16, 1  stream | 4.70 /  7797.1 |
+| bf16, 2 streams | 5.10 / 15142   |
