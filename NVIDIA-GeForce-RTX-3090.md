@@ -23,7 +23,7 @@ Measurements: FPS / Device Memory (MB)
 | real-esrgan (v2/v3, xsx2)                     | 16.65 /  955.480 | 22.53 /  1645.904 | 22.49 /  2336.324 |
 | scunet color                                  |  4.20 / 2847.708 |  4.33 /  6646.884 |  4.33 /  9792.736 |
 
-### vsmlrt v14.test3
+### vsmlrt v14.test4
 - processor clock @ 1695 MHz
 - driver 552.22
 - Windows Server 2022
