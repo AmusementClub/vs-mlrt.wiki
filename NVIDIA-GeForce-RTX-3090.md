@@ -1,4 +1,4 @@
-Ampere, GA102, 10496 shaders, PCIe x16 4.0
+Ampere, GA102, 10496 shaders, PCIe 4.0 x16
 
 ## Benchmark
 
