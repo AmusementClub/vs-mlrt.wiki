@@ -11,6 +11,7 @@
   - [RIFE](RIFE)
 - Device-specific benchmarks
   - [NVIDIA GeForce RTX 4090](NVIDIA-GeForce-RTX-4090)
+  - [NVIDIA GeForce RTX 3090](NVIDIA-GeForce-RTX-3090)
   - [NVIDIA Quadro P6000](NVIDIA-Quadro-P6000)
   - [AMD Radeon Pro V620](AMD-Radeon-Pro-V620)
   - [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
