@@ -1,4 +1,4 @@
-Ada, AD102, 16384 shaders, PCIe x16 4.0
+Ada, AD102, 16384 shaders, PCIe 4.0 x16
 
 Thanks to [@MysteryDove](https://github.com/MysteryDove)
 
