@@ -26,8 +26,8 @@ measurements: fps / device memory (MB)
 | realesrgan [2]         | 5.75 / 1961 | 11.57 /  959 |
 | rife [3]               |     N/A     |      N/A     |
 
-[1] tested on [MIGraphX 2.10.0](https://github.com/ROCm/AMDMIGraphX/commit/ecd5adc68e46b33146e37ae8e3897b73a901cc92), requiers [MIGraphX 2.9.0](https://github.com/ROCm/AMDMIGraphX/commit/2d4a6507c3ad41f9d7ea36de1d7fb257cc788585s) and replacing edge padding by reflection padding
+[1] tested on [MIGraphX 2.10.0](https://github.com/ROCm/AMDMIGraphX/commit/ecd5adc68e46b33146e37ae8e3897b73a901cc92), requiers [MIGraphX 2.9.0](https://github.com/ROCm/AMDMIGraphX/commit/2d4a6507c3ad41f9d7ea36de1d7fb257cc788585) and replacing edge padding by reflection padding
 
-[2] tested on [MIGraphX 2.10.0](https://github.com/ROCm/AMDMIGraphX/commit/ecd5adc68e46b33146e37ae8e3897b73a901cc92), requiers [MIGraphX 2.9.0](https://github.com/ROCm/AMDMIGraphX/commit/2d4a6507c3ad41f9d7ea36de1d7fb257cc788585s)
+[2] tested on [MIGraphX 2.10.0](https://github.com/ROCm/AMDMIGraphX/commit/ecd5adc68e46b33146e37ae8e3897b73a901cc92), requiers [MIGraphX 2.9.0](https://github.com/ROCm/AMDMIGraphX/commit/2d4a6507c3ad41f9d7ea36de1d7fb257cc788585)
 
 [3] missing support for [`GridSample`](https://github.com/ROCm/AMDMIGraphX/tree/grid_sample) operation
