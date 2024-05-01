@@ -22,7 +22,7 @@ The following models are available:
 - [NVIDIA GeForce RTX 3090](NVIDIA-GeForce-RTX-3090)
 - [NVIDIA GeForce RTX 2080 Ti](NVIDIA-GeForce-RTX-2080-Ti)
 - [NVIDIA Quadro P6000](NVIDIA-Quadro-P6000)
-- [AMD Radeon RX 7900 XT](AMD-Radeon-RX-7900-XTX)
+- [AMD Radeon RX 7900 XTX](AMD-Radeon-RX-7900-XTX)
 - [AMD Radeon Pro V620](AMD-Radeon-Pro-V620)
 - [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
 - [AMD EPYC Zen4](AMD-EPYC-Zen4)
