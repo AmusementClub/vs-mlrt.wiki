@@ -17,6 +17,7 @@
   - [AMD Radeon RX 7900 XTX](AMD-Radeon-RX-7900-XTX)
   - [AMD Radeon Pro V620](AMD-Radeon-Pro-V620)
   - [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
+  - [AMD Radeon VII](AMD-Radeon-VII)
   - [AMD EPYC Zen4](AMD-EPYC-Zen4)
   - [Intel Arc A380](Intel-Arc-A380)
   - [Intel Arc A770](Intel-Arc-A770)
