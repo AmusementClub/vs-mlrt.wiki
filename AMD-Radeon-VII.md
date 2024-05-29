@@ -3,12 +3,12 @@ Vega 7nm, Vega 20, 3840 shaders, PCIe 3.0 x16
 ## Benchmark
 
 ### vsmlrt [v14-39-g45ae058](https://github.com/AmusementClub/vs-mlrt/tree/45ae058b1a56423325003a7ddfe1329454eb81e6)
-- processor clock @ 1800 MHz
+- processor clock @ 1801 MHz
 - memory clock @ 1000 MHz
 - driver 6.0.32831
 - Linux 6.5.0-25-generic
 - Python 3.10.12
-- vapourSynth-classic R57.A9
+- VapourSynth-classic R57.A9
 
 #### MIGX
 1920x1080 rgbs, MIGraphX [2.10.0.2dcca47](https://github.com/ROCm/AMDMIGraphX/tree/2dcca47322b967fc99093ec74d940d261d2713a4)
