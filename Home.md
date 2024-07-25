@@ -27,6 +27,7 @@ The following models are available:
 - [AMD Radeon Pro V520](AMD-Radeon-Pro-V520)
 - [AMD Radeon VII](AMD-Radeon-VII)
 - [AMD EPYC Zen4](AMD-EPYC-Zen4)
+- [Intel Core Ultra 7 155H](Intel-Core-Ultra-7-155H)
 - [Intel Arc A380](Intel-Arc-A380)
 - [Intel Arc A770](Intel-Arc-A770)
 - [Intel Data Center GPU Flex 170](Intel-Data-Center-GPU-Flex-170)
