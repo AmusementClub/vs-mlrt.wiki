@@ -9,6 +9,7 @@
   - [RealESRGANv2](RealESRGANv2)
   - [Real-CUGAN](CUGAN)
   - [RIFE](RIFE)
+  - [External models](https://github.com/AmusementClub/vs-mlrt/releases/tag/external-models)
 - Device-specific benchmarks
   - [NVIDIA GeForce RTX 4090](NVIDIA-GeForce-RTX-4090)
   - [NVIDIA GeForce RTX 3090](NVIDIA-GeForce-RTX-3090)
