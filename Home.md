@@ -15,6 +15,7 @@ The following models are available:
 - [RealESRGANv2](RealESRGANv2): anime super-resolution / upscaling
 - [Real-CUGAN](CUGAN): anime super-resolution / upscaling / denoising
 - [RIFE](RIFE): video frame interpolation
+- [External models](https://github.com/AmusementClub/vs-mlrt/releases/tag/external-models)
 
 # Device-specific benchmarks
 
