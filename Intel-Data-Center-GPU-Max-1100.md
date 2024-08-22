@@ -18,6 +18,7 @@ Measurements: FPS
 | waifu2x upconv7        |   27.92  |
 | waifu2x upresnet10     |   23.48  |
 | waifu2x cunet / cugan  |   12.66  |
+| waifu2x swin_unet      |    2.55  |
 | artcnn c16f64          |   44.34  |
 | artcnn r8f64           |   28.86  |
 | artcnn r16f96          |    6.37  |
