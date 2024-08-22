@@ -32,4 +32,5 @@ The following models are available:
 - [Intel Arc A380](Intel-Arc-A380)
 - [Intel Arc A770](Intel-Arc-A770)
 - [Intel Data Center GPU Flex 170](Intel-Data-Center-GPU-Flex-170)
+- [Intel Data Center GPU Max 1100](Intel-Data-Center-GPU-Max-1100)
 - [Intel Xeon Sapphire Rapids](Intel-Xeon-Sapphire-Rapids)
