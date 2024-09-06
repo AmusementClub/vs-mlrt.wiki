@@ -6,7 +6,7 @@
 #### FP16
 640x360 rgbs
 
-(CPU: FP32)
+(CPU: FP32, GPU and NPU: fp16)
 
 Measurements: FPS
 
